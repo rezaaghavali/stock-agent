@@ -1,13 +1,13 @@
 {
- "updated": "2026-11-24 03:06 UTC",
+ "updated": "2026-12-01 07:26 UTC",
  "mode": "paper",
- "note": "Threshold 70.",
+ "note": "Threshold 60.",
  "floor": 30,
- "threshold": 70,
+ "threshold": 60,
  "market": {
-  "score": 44,
-  "sp500_vs_200d": -0.015,
-  "vix": 26.6
+  "score": 58,
+  "sp500_vs_200d": -0.002,
+  "vix": 22.0
  },
  "budget": 100,
  "allocation": "equal",
@@ -15,21 +15,21 @@
  "stocks": [
   {
    "ticker": "AAPL",
-   "score": 61.3,
+   "score": 62.2,
    "metrics": 7,
-   "order": 0,
-   "price": 349.08,
+   "order": 20.0,
+   "price": 354.0,
    "breakdown": [
     {
      "k": "pe",
-     "v": 38.873,
+     "v": 38.9011,
      "pts": 20,
      "w": 2.0
     },
     {
      "k": "peg",
-     "v": 2.77,
-     "pts": 12,
+     "v": 4.01,
+     "pts": 0,
      "w": 1.5
     },
     {
@@ -52,14 +52,14 @@
     },
     {
      "k": "trend200",
-     "v": 0.1515,
+     "v": 0.1613,
      "pts": 100,
      "w": 1.5
     },
     {
      "k": "rsi",
-     "v": 63.3032,
-     "pts": 33,
+     "v": 53.8477,
+     "pts": 60,
      "w": 1.0
     }
    ],
@@ -67,10 +67,10 @@
     "longName": "Apple Inc.",
     "sector": "Technology",
     "industry": "Consumer Electronics",
-    "marketCap": 5072893771776.0,
-    "trailingPE": 38.87305,
-    "forwardPE": 33.017014,
-    "priceToBook": 45.25865,
+    "marketCap": 5144392499200.0,
+    "trailingPE": 38.901096,
+    "forwardPE": 33.482365,
+    "priceToBook": 45.896538,
     "beta": 1.089,
     "fiftyTwoWeekHigh": 360.83,
     "fiftyTwoWeekLow": 243.42,
@@ -146,21 +146,21 @@
   },
   {
    "ticker": "MSFT",
-   "score": 90.3,
+   "score": 89.8,
    "metrics": 7,
    "order": 20.0,
-   "price": 492.5,
+   "price": 487.2,
    "breakdown": [
     {
      "k": "pe",
-     "v": 25.7046,
-     "pts": 64,
+     "v": 25.428,
+     "pts": 65,
      "w": 2.0
     },
     {
      "k": "peg",
-     "v": 1.43,
-     "pts": 78,
+     "v": 1.55,
+     "pts": 72,
      "w": 1.5
     },
     {
@@ -183,14 +183,14 @@
     },
     {
      "k": "trend200",
-     "v": 0.1132,
-     "pts": 100,
+     "v": 0.097,
+     "pts": 99,
      "w": 1.5
     },
     {
      "k": "rsi",
-     "v": 40.9346,
-     "pts": 97,
+     "v": 20.2163,
+     "pts": 100,
      "w": 1.0
     }
    ],
@@ -198,10 +198,10 @@
     "longName": "Microsoft Corporation",
     "sector": "Technology",
     "industry": "Software - Infrastructure",
-    "marketCap": 3657400844288.0,
-    "trailingPE": 25.704594,
-    "forwardPE": 20.350533,
-    "priceToBook": 7.774147,
+    "marketCap": 3618042019840.0,
+    "trailingPE": 25.427977,
+    "forwardPE": 20.109123,
+    "priceToBook": 7.6904864,
     "beta": 1.045,
     "fiftyTwoWeekHigh": 559.15,
     "fiftyTwoWeekLow": 349.2,
@@ -277,20 +277,20 @@
   },
   {
    "ticker": "GOOGL",
-   "score": 83.5,
+   "score": 84.2,
    "metrics": 7,
    "order": 20.0,
-   "price": 282.1,
+   "price": 295.16,
    "breakdown": [
     {
      "k": "pe",
-     "v": 14.7311,
-     "pts": 100,
+     "v": 15.4131,
+     "pts": 99,
      "w": 2.0
     },
     {
      "k": "peg",
-     "v": 0.94,
+     "v": 0.48,
      "pts": 100,
      "w": 1.5
     },
@@ -314,14 +314,14 @@
     },
     {
      "k": "trend200",
-     "v": -0.1617,
-     "pts": 0,
+     "v": -0.1211,
+     "pts": 12,
      "w": 1.5
     },
     {
      "k": "rsi",
-     "v": 51.1811,
-     "pts": 68,
+     "v": 53.582,
+     "pts": 61,
      "w": 1.0
     }
    ],
@@ -329,13 +329,13 @@
     "longName": "Alphabet Inc.",
     "sector": "Communication Services",
     "industry": "Internet Content & Information",
-    "marketCap": 3468137332736.0,
-    "trailingPE": 14.731071,
-    "forwardPE": 18.441067,
-    "priceToBook": 5.258547,
+    "marketCap": 3628696862720.0,
+    "trailingPE": 15.413055,
+    "forwardPE": 19.294807,
+    "priceToBook": 5.5019946,
     "beta": 1.226,
     "fiftyTwoWeekHigh": 408.61,
-    "fiftyTwoWeekLow": 264.22,
+    "fiftyTwoWeekLow": 262.73,
     "totalRevenue": 471097999360.0,
     "revenueGrowth": 0.247,
     "grossMargins": 0.60857,
@@ -408,20 +408,20 @@
   },
   {
    "ticker": "NVDA",
-   "score": 84.7,
+   "score": 85.4,
    "metrics": 7,
    "order": 20.0,
-   "price": 165.05,
+   "price": 152.55,
    "breakdown": [
     {
      "k": "pe",
-     "v": 17.7282,
-     "pts": 91,
+     "v": 16.6176,
+     "pts": 95,
      "w": 2.0
     },
     {
      "k": "peg",
-     "v": 0.15,
+     "v": 0.17,
      "pts": 100,
      "w": 1.5
     },
@@ -445,13 +445,13 @@
     },
     {
      "k": "trend200",
-     "v": -0.1869,
+     "v": -0.2458,
      "pts": 0,
      "w": 1.5
     },
     {
      "k": "rsi",
-     "v": 35.1752,
+     "v": 39.2369,
      "pts": 100,
      "w": 1.0
     }
@@ -460,10 +460,10 @@
     "longName": "NVIDIA Corporation",
     "sector": "Technology",
     "industry": "Semiconductors",
-    "marketCap": 3985462263808.0,
-    "trailingPE": 17.728249,
-    "forwardPE": 9.93961,
-    "priceToBook": 14.920448,
+    "marketCap": 3683624943616.0,
+    "trailingPE": 16.617647,
+    "forwardPE": 9.186837,
+    "priceToBook": 13.790454,
     "beta": 2.247,
     "fiftyTwoWeekHigh": 243.37,
     "fiftyTwoWeekLow": 124.5,
@@ -539,27 +539,27 @@
   },
   {
    "ticker": "VOO",
-   "score": 73.6,
+   "score": 74.0,
    "metrics": 3,
    "order": 20.0,
-   "price": 663.91,
+   "price": 672.84,
    "breakdown": [
     {
      "k": "pe",
-     "v": 22.4287,
-     "pts": 75,
+     "v": 22.7304,
+     "pts": 74,
      "w": 2.0
     },
     {
      "k": "trend200",
-     "v": -0.0111,
-     "pts": 56,
+     "v": 0.0011,
+     "pts": 60,
      "w": 1.5
     },
     {
      "k": "rsi",
-     "v": 40.8747,
-     "pts": 98,
+     "v": 42.1629,
+     "pts": 94,
      "w": 1.0
     }
    ],
@@ -568,7 +568,7 @@
     "sector": null,
     "industry": null,
     "marketCap": null,
-    "trailingPE": 22.428734,
+    "trailingPE": 22.730415,
     "forwardPE": null,
     "priceToBook": null,
     "beta": null,
@@ -593,139 +593,184 @@
  "positions": [
   {
    "ticker": "AAPL",
-   "invested": 60.0,
-   "value": 60.02
+   "invested": 80.0,
+   "value": 80.87
   },
   {
    "ticker": "GOOGL",
-   "invested": 80.0,
-   "value": 79.35
+   "invested": 100.0,
+   "value": 103.03
   },
   {
    "ticker": "MSFT",
-   "invested": 80.0,
-   "value": 75.36
+   "invested": 100.0,
+   "value": 94.55
   },
   {
    "ticker": "NVDA",
-   "invested": 80.0,
-   "value": 77.63
+   "invested": 100.0,
+   "value": 91.75
   },
   {
    "ticker": "VOO",
-   "invested": 80.0,
-   "value": 78.32
+   "invested": 100.0,
+   "value": 99.38
   }
  ],
  "overview": {
   "indices": {
    "S&P 500": {
-    "price": 7237.17,
-    "d1": 4.73,
-    "d1a": 326.78,
-    "m1": -5.07
+    "price": 7344.73,
+    "d1": 0.65,
+    "d1a": 47.24,
+    "m1": -4.87
    },
    "Nasdaq": {
-    "price": 24089.56,
-    "d1": 6.51,
-    "d1a": 1471.83,
-    "m1": -7.19
+    "price": 24479.21,
+    "d1": 1.45,
+    "d1a": 349.71,
+    "m1": -6.51
    },
    "Dow": {
-    "price": 49595.31,
-    "d1": 3.01,
-    "d1a": 1447.98,
-    "m1": -5.02
+    "price": 50823.73,
+    "d1": 0.1,
+    "d1a": 48.79,
+    "m1": -2.9
    },
    "Russell 2000": {
-    "price": 2669.66,
-    "d1": 3.4,
-    "d1a": 87.86,
-    "m1": -3.83
+    "price": 2751.26,
+    "d1": 0.03,
+    "d1a": 0.96,
+    "m1": -3.78
    },
    "VIX": {
-    "price": 26.62,
-    "d1": -25.83,
-    "d1a": -9.27,
-    "m1": 36.86
+    "price": 21.96,
+    "d1": -7.77,
+    "d1a": -1.85,
+    "m1": 13.08
    },
    "10Y yield": {
     "price": 4.92,
-    "d1": 0.12,
-    "d1a": 0.01,
-    "m1": -1.4
+    "d1": -0.26,
+    "d1a": -0.01,
+    "m1": -1.32
    }
   },
   "sectors": {
    "Technology": {
-    "price": 162.38,
-    "d1": 8.97,
-    "d1a": 13.37,
-    "m1": -11.38
+    "price": 161.85,
+    "d1": 1.06,
+    "d1a": 1.7,
+    "m1": -14.25
    },
    "Financials": {
-    "price": 55.65,
-    "d1": 1.98,
-    "d1a": 1.08,
-    "m1": -0.45
+    "price": 56.87,
+    "d1": -0.51,
+    "d1a": -0.29,
+    "m1": -0.12
    },
    "Health Care": {
-    "price": 179.42,
-    "d1": 1.23,
-    "d1a": 2.18,
-    "m1": 0.08
+    "price": 183.3,
+    "d1": -0.49,
+    "d1a": -0.9,
+    "m1": -0.4
    },
    "Energy": {
-    "price": 59.87,
-    "d1": -1.06,
-    "d1a": -0.64,
-    "m1": -13.64
+    "price": 62.22,
+    "d1": 0.89,
+    "d1a": 0.55,
+    "m1": -9.45
    },
    "Consumer Discretionary": {
-    "price": 116.93,
-    "d1": 3.97,
-    "d1a": 4.47,
-    "m1": 3.39
+    "price": 120.29,
+    "d1": 0.27,
+    "d1a": 0.32,
+    "m1": 3.52
    },
    "Consumer Staples": {
-    "price": 90.38,
-    "d1": -0.09,
-    "d1a": -0.08,
-    "m1": 2.4
+    "price": 91.21,
+    "d1": -1.59,
+    "d1a": -1.47,
+    "m1": 3.44
    },
    "Industrials": {
-    "price": 162.47,
-    "d1": 3.9,
-    "d1a": 6.1,
-    "m1": -1.31
+    "price": 166.95,
+    "d1": 0.84,
+    "d1a": 1.39,
+    "m1": -1.87
    },
    "Utilities": {
-    "price": 43.32,
-    "d1": 1.48,
-    "d1a": 0.63,
-    "m1": 1.79
+    "price": 43.56,
+    "d1": -0.39,
+    "d1a": -0.17,
+    "m1": 0.97
    },
    "Materials": {
-    "price": 49.9,
-    "d1": 3.23,
-    "d1a": 1.56,
-    "m1": -2.75
+    "price": 51.84,
+    "d1": -0.59,
+    "d1a": -0.31,
+    "m1": -1.31
    },
    "Real Estate": {
-    "price": 42.9,
-    "d1": 1.04,
-    "d1a": 0.44,
-    "m1": 0.78
+    "price": 43.69,
+    "d1": -1.02,
+    "d1a": -0.45,
+    "m1": 1.46
    },
    "Communication": {
-    "price": 103.6,
-    "d1": 3.57,
-    "d1a": 3.57,
-    "m1": -1.81
+    "price": 109.26,
+    "d1": 1.66,
+    "d1a": 1.78,
+    "m1": 7.95
    }
   }
  },
  "trades": [
+  {
+   "week": "2026-W49",
+   "date": "2026-12-01",
+   "mode": "paper",
+   "ticker": "VOO",
+   "usd": "20.0",
+   "price": "672.84",
+   "shares": "0.029725"
+  },
+  {
+   "week": "2026-W49",
+   "date": "2026-12-01",
+   "mode": "paper",
+   "ticker": "NVDA",
+   "usd": "20.0",
+   "price": "152.55",
+   "shares": "0.131105"
+  },
+  {
+   "week": "2026-W49",
+   "date": "2026-12-01",
+   "mode": "paper",
+   "ticker": "GOOGL",
+   "usd": "20.0",
+   "price": "295.16",
+   "shares": "0.06776"
+  },
+  {
+   "week": "2026-W49",
+   "date": "2026-12-01",
+   "mode": "paper",
+   "ticker": "MSFT",
+   "usd": "20.0",
+   "price": "487.2",
+   "shares": "0.041051"
+  },
+  {
+   "week": "2026-W49",
+   "date": "2026-12-01",
+   "mode": "paper",
+   "ticker": "AAPL",
+   "usd": "20.0",
+   "price": "354.0",
+   "shares": "0.056497"
+  },
   {
    "week": "2026-W48",
    "date": "2026-11-24",
@@ -815,51 +860,6 @@
    "usd": "20.0",
    "price": "691.87",
    "shares": "0.028907"
-  },
-  {
-   "week": "2026-W46",
-   "date": "2026-11-10",
-   "mode": "paper",
-   "ticker": "NVDA",
-   "usd": "20.0",
-   "price": "178.67",
-   "shares": "0.111938"
-  },
-  {
-   "week": "2026-W46",
-   "date": "2026-11-10",
-   "mode": "paper",
-   "ticker": "GOOGL",
-   "usd": "20.0",
-   "price": "288.15",
-   "shares": "0.069408"
-  },
-  {
-   "week": "2026-W46",
-   "date": "2026-11-10",
-   "mode": "paper",
-   "ticker": "MSFT",
-   "usd": "20.0",
-   "price": "545.18",
-   "shares": "0.036685"
-  },
-  {
-   "week": "2026-W46",
-   "date": "2026-11-10",
-   "mode": "paper",
-   "ticker": "AAPL",
-   "usd": "20.0",
-   "price": "350.69",
-   "shares": "0.05703"
-  },
-  {
-   "week": "2026-W45",
-   "date": "2026-11-05",
-   "mode": "paper",
-   "ticker": "VOO",
-   "usd": "20.0",
-   "price": "677.12",
-   "shares": "0.029537"
   }
  ]
 }
