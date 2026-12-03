@@ -1,16 +1,23 @@
 {
- "updated": "2026-12-02 17:15 UTC",
+ "updated": "2026-12-03 21:20 UTC",
  "market": {
-  "score": 66,
-  "sp500_vs_200d": 0.005,
-  "vix": 18.7
+  "score": 67,
+  "sp500_vs_200d": 0.006,
+  "vix": 18.4
  },
  "threshold": 60,
- "note": "Threshold 60. 27 cleared it.",
+ "note": "Threshold 60. 30 cleared it.",
  "budget": 1000,
  "slot": 100.0,
  "scanned": 112,
  "candidates": [
+  {
+   "ticker": "COP",
+   "tech": 92.1,
+   "score": 95.3,
+   "n": 7,
+   "order": 100.0
+  },
   {
    "ticker": "BRK-B",
    "tech": 100.0,
@@ -19,135 +26,128 @@
    "order": 100.0
   },
   {
-   "ticker": "MSFT",
-   "tech": 90.8,
-   "score": 88.4,
+   "ticker": "CVX",
+   "tech": 90.1,
+   "score": 90.0,
    "n": 7,
    "order": 100.0
   },
   {
-   "ticker": "CVX",
-   "tech": 80.2,
-   "score": 87.7,
+   "ticker": "MSFT",
+   "tech": 87.8,
+   "score": 87.9,
    "n": 7,
    "order": 100.0
   },
   {
    "ticker": "XOM",
-   "tech": 81.5,
-   "score": 86.0,
+   "tech": 85.2,
+   "score": 87.0,
    "n": 7,
    "order": 100.0
   },
   {
    "ticker": "AMZN",
-   "tech": 82.2,
-   "score": 85.9,
+   "tech": 81.8,
+   "score": 86.0,
    "n": 7,
    "order": 100.0
   },
   {
    "ticker": "MO",
-   "tech": 89.4,
-   "score": 81.4,
+   "tech": 92.1,
+   "score": 82.2,
    "n": 6,
    "order": 100.0
   },
   {
-   "ticker": "BLK",
-   "tech": 99.9,
-   "score": 79.3,
+   "ticker": "CME",
+   "tech": 86.7,
+   "score": 80.2,
    "n": 7,
    "order": 100.0
   },
   {
-   "ticker": "APH",
-   "tech": 81.9,
-   "score": 78.6,
+   "ticker": "BLK",
+   "tech": 96.8,
+   "score": 78.7,
    "n": 7,
    "order": 100.0
   },
   {
    "ticker": "PGR",
-   "tech": 89.7,
-   "score": 76.5,
+   "tech": 93.0,
+   "score": 77.2,
    "n": 7,
    "order": 100.0
   },
   {
-   "ticker": "ANET",
-   "tech": 88.4,
-   "score": 76.1,
-   "n": 6,
-   "order": 100.0
+   "ticker": "APH",
+   "tech": 80.8,
+   "score": 77.2,
+   "n": 7,
+   "order": 0
   },
   {
    "ticker": "ICE",
-   "tech": 88.6,
-   "score": 75.8,
+   "tech": 91.6,
+   "score": 76.8,
    "n": 7,
+   "order": 0
+  },
+  {
+   "ticker": "ANET",
+   "tech": 91.3,
+   "score": 76.1,
+   "n": 6,
    "order": 0
   },
   {
    "ticker": "LLY",
-   "tech": 93.4,
-   "score": 74.2,
-   "n": 7,
-   "order": 0
-  },
-  {
-   "ticker": "V",
-   "tech": 83.8,
-   "score": 74.0,
+   "tech": 96.1,
+   "score": 74.7,
    "n": 7,
    "order": 0
   },
   {
    "ticker": "UNP",
-   "tech": 86.6,
-   "score": 72.7,
+   "tech": 90.4,
+   "score": 73.5,
    "n": 7,
    "order": 0
   },
   {
-   "ticker": "VRTX",
-   "tech": 92.6,
-   "score": 72.4,
+   "ticker": "V",
+   "tech": 80.8,
+   "score": 73.4,
    "n": 7,
    "order": 0
   },
   {
-   "ticker": "ACN",
-   "tech": 100.0,
-   "score": 71.8,
+   "ticker": "MDT",
+   "tech": 92.2,
+   "score": 73.2,
    "n": 7,
    "order": 0
   },
   {
    "ticker": "CB",
-   "tech": 81.5,
-   "score": 71.4,
+   "tech": 86.2,
+   "score": 72.5,
    "n": 7,
    "order": 0
   },
   {
-   "ticker": "USB",
-   "tech": 80.2,
-   "score": 71.3,
-   "n": 6,
-   "order": 0
-  },
-  {
-   "ticker": "MDT",
-   "tech": 95.3,
-   "score": 70.8,
+   "ticker": "VRTX",
+   "tech": 90.4,
+   "score": 71.2,
    "n": 7,
    "order": 0
   },
   {
    "ticker": "TXN",
-   "tech": 91.0,
-   "score": 70.5,
+   "tech": 94.6,
+   "score": 69.8,
    "n": 7,
    "order": 0
   }
@@ -155,78 +155,83 @@
  "positions": [
   {
    "ticker": "AMZN",
-   "invested": 200.0,
-   "value": 201.14
+   "invested": 300.0,
+   "value": 298.69
   },
   {
    "ticker": "ANET",
    "invested": 100.0,
-   "value": 100.07
+   "value": 102.14
   },
   {
    "ticker": "APH",
    "invested": 100.0,
-   "value": 99.98
+   "value": 98.74
   },
   {
    "ticker": "BLK",
-   "invested": 200.0,
-   "value": 200.26
+   "invested": 300.0,
+   "value": 297.95
   },
   {
    "ticker": "BRK-B",
+   "invested": 200.0,
+   "value": 200.18
+  },
+  {
+   "ticker": "CME",
    "invested": 100.0,
    "value": 100.0
   },
   {
    "ticker": "COP",
-   "invested": 100.0,
-   "value": 102.96
+   "invested": 200.0,
+   "value": 200.01
   },
   {
    "ticker": "CRM",
    "invested": 100.0,
-   "value": 87.7
+   "value": 82.9
   },
   {
    "ticker": "CVX",
-   "invested": 200.0,
-   "value": 200.42
+   "invested": 300.0,
+   "value": 296.43
   },
   {
    "ticker": "ICE",
    "invested": 100.0,
-   "value": 103.8
+   "value": 101.54
   },
   {
    "ticker": "JPM",
    "invested": 100.0,
-   "value": 96.93
+   "value": 95.48
   },
   {
    "ticker": "MO",
-   "invested": 100.0,
-   "value": 100.01
+   "invested": 200.0,
+   "value": 199.92
   },
   {
    "ticker": "MSFT",
-   "invested": 200.0,
-   "value": 188.25
+   "invested": 300.0,
+   "value": 286.14
   },
   {
    "ticker": "PGR",
-   "invested": 100.0,
-   "value": 100.02
+   "invested": 200.0,
+   "value": 199.35
   },
   {
    "ticker": "TXN",
    "invested": 100.0,
-   "value": 101.13
+   "value": 104.12
   },
   {
    "ticker": "XOM",
-   "invested": 200.0,
-   "value": 197.81
+   "invested": 300.0,
+   "value": 294.63
   }
  ],
  "history": [
@@ -240,6 +245,12 @@
    "invested": 2000.0,
    "value": 1980.48,
    "bench": 2007.93
+  },
+  {
+   "date": "2026-12-03",
+   "invested": 3000.0,
+   "value": 2958.22,
+   "bench": 3009.11
   }
  ],
  "cohorts": [
@@ -247,16 +258,102 @@
    "date": "2026-11-05",
    "n": 10,
    "invested": 1000.0,
-   "value": 980.38
+   "value": 964.96
   },
   {
    "date": "2026-12-02",
    "n": 10,
    "invested": 1000.0,
-   "value": 1000.1
+   "value": 993.26
+  },
+  {
+   "date": "2026-12-03",
+   "n": 10,
+   "invested": 1000.0,
+   "value": 1000.0
   }
  ],
  "trades": [
+  {
+   "date": "2026-12-03",
+   "ticker": "PGR",
+   "usd": "100.0",
+   "price": "228.37",
+   "shares": "0.437886",
+   "score": "77.2"
+  },
+  {
+   "date": "2026-12-03",
+   "ticker": "BLK",
+   "usd": "100.0",
+   "price": "1158.36",
+   "shares": "0.086329",
+   "score": "78.7"
+  },
+  {
+   "date": "2026-12-03",
+   "ticker": "CME",
+   "usd": "100.0",
+   "price": "317.08",
+   "shares": "0.315378",
+   "score": "80.2"
+  },
+  {
+   "date": "2026-12-03",
+   "ticker": "MO",
+   "usd": "100.0",
+   "price": "77.13",
+   "shares": "1.296512",
+   "score": "82.2"
+  },
+  {
+   "date": "2026-12-03",
+   "ticker": "AMZN",
+   "usd": "100.0",
+   "price": "258.78",
+   "shares": "0.386429",
+   "score": "86.0"
+  },
+  {
+   "date": "2026-12-03",
+   "ticker": "XOM",
+   "usd": "100.0",
+   "price": "161.37",
+   "shares": "0.619694",
+   "score": "87.0"
+  },
+  {
+   "date": "2026-12-03",
+   "ticker": "MSFT",
+   "usd": "100.0",
+   "price": "467.11",
+   "shares": "0.214082",
+   "score": "87.9"
+  },
+  {
+   "date": "2026-12-03",
+   "ticker": "CVX",
+   "usd": "100.0",
+   "price": "212.33",
+   "shares": "0.470965",
+   "score": "90.0"
+  },
+  {
+   "date": "2026-12-03",
+   "ticker": "BRK-B",
+   "usd": "100.0",
+   "price": "574.46",
+   "shares": "0.174077",
+   "score": "92.1"
+  },
+  {
+   "date": "2026-12-03",
+   "ticker": "COP",
+   "usd": "100.0",
+   "price": "137.51",
+   "shares": "0.72722",
+   "score": "95.3"
+  },
   {
    "date": "2026-12-02",
    "ticker": "ANET",
